@@ -1,0 +1,13 @@
+node_modules/
+.env
+dist/
+.DS_Store
+.agents/
+.antigravity/
+.claude/
+.codex/
+.copilot/
+.cursor/
+.gemini/
+.nitrostudio/
+.opencode/
